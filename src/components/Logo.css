@@ -1,0 +1,130 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  user-select: none;
+}
+
+/* ── Camera SVG ── */
+.logo__camera {
+  display: block;
+  overflow: visible;
+}
+
+.logo--md .logo__camera { width: 36px; height: 26px; }
+.logo--sm .logo__camera { width: 28px; height: 20px; }
+.logo--lg .logo__camera { width: 52px; height: 38px; }
+
+.logo__body {
+  fill: rgba(201, 169, 110, 0.12);
+  stroke: var(--accent);
+  stroke-width: 1.4;
+}
+
+.logo__shutter {
+  fill: var(--accent);
+  opacity: 0.7;
+}
+
+.logo__flash {
+  fill: var(--accent);
+  opacity: 0.5;
+}
+
+.logo__lens-housing {
+  fill: rgba(10, 10, 10, 0.6);
+  stroke: var(--accent);
+  stroke-width: 1.4;
+}
+
+.logo__lens-glass {
+  fill: rgba(201, 169, 110, 0.08);
+  stroke: var(--accent);
+  stroke-width: 1;
+  opacity: 0.9;
+}
+
+.logo__lens-inner {
+  fill: rgba(201, 169, 110, 0.22);
+}
+
+.logo__glare {
+  fill: rgba(255, 255, 255, 0.55);
+}
+
+/* Focus ring pulse */
+.logo__focus-ring {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1;
+  opacity: 0;
+  transform-origin: 22px 20px;
+  animation: focusPulse 3s ease-out infinite;
+}
+
+@keyframes focusPulse {
+  0%   { opacity: 0;   r: 8.5;  stroke-width: 1;   }
+  15%  { opacity: 0.6;           stroke-width: 1;   }
+  100% { opacity: 0;   r: 16;   stroke-width: 0;   }
+}
+
+/* ── Text ── */
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  line-height: 1;
+}
+
+.logo__brad {
+  display: flex;
+  align-items: baseline;
+  gap: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  line-height: 1;
+}
+
+.logo--md .logo__brad { font-size: 1.35rem; }
+.logo--sm .logo__brad { font-size: 1rem; }
+.logo--lg .logo__brad { font-size: 1.8rem; }
+
+.logo__b {
+  color: var(--accent);
+  font-weight: 700;
+  font-style: italic;
+}
+
+.logo__rad {
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.logo__productions {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-top: 1px;
+}
+
+.logo--md .logo__productions { font-size: 0.48rem; }
+.logo--sm .logo__productions { font-size: 0.38rem; }
+.logo--lg .logo__productions { font-size: 0.6rem; }
+
+/* Hover: speed up pulse & brighten camera */
+.logo:hover .logo__focus-ring {
+  animation-duration: 1.2s;
+}
+
+.logo:hover .logo__lens-housing {
+  stroke: var(--accent-light);
+}
+
+.logo:hover .logo__body {
+  stroke: var(--accent-light);
+  fill: rgba(201, 169, 110, 0.18);
+  transition: all 0.3s ease;
+}

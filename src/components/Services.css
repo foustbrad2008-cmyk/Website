@@ -1,0 +1,226 @@
+.services {
+  background: var(--bg-secondary);
+}
+
+.services__header {
+  margin-bottom: 3.5rem;
+}
+
+/* Cards grid */
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.services__card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.services__card:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-4px);
+}
+
+.services__card--popular {
+  border-color: var(--accent);
+  background: linear-gradient(160deg, rgba(201, 169, 110, 0.06) 0%, var(--bg-card) 60%);
+}
+
+.services__card--popular:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(201, 169, 110, 0.12);
+}
+
+.services__popular-badge {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: var(--bg-primary);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.3rem 1rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.services__card-top {
+  margin-bottom: 1.75rem;
+}
+
+.services__icon {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.services__name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.services__tagline {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.services__price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.services__price-amount {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.services__price-unit {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Features */
+.services__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 2rem;
+  flex: 1;
+}
+
+.services__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.services__check {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: var(--accent);
+  margin-top: 1px;
+}
+
+/* Button */
+.services__btn {
+  display: block;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.85rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  transition: all var(--transition);
+  margin-top: auto;
+}
+
+.services__btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.services__btn--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg-primary);
+}
+
+.services__btn--primary:hover {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+  color: var(--bg-primary);
+}
+
+/* Add-ons */
+.services__addons {
+  border-top: 1px solid var(--border);
+  padding-top: 3rem;
+}
+
+.services__addons-title {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+.services__addons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.services__addon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition);
+}
+
+.services__addon:hover {
+  border-color: var(--border-accent);
+}
+
+.services__addon-label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.services__addon-price {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.services__addons-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .services__addons-grid {
+    grid-template-columns: 1fr;
+  }
+}
