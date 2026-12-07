@@ -30,9 +30,9 @@ export default function About() {
             <h2 className="section-title">Behind the Lens</h2>
             <p className="about__bio">
               Hey, I'm <strong>Brad</strong> — the creative eye behind B-Rad Productions.
-              Based wherever the light takes me, I specialize in sports action and scenic
-              cinematography. Whether it's a game-winning play frozen in a single frame
-              or a landscape bathed in golden hour light, I'm there to capture what words can't.
+              It started with my grandfather's camera. When he passed, I picked it up,
+              learned everything I could, and never put it down. Every shot since has been
+              a way to keep his memory alive — and that's still what drives every frame I take.
             </p>
             <p className="about__bio">
               My style blends cinematic technique with a natural, documentary approach —

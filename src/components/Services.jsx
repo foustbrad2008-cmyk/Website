@@ -99,7 +99,7 @@ export default function Services() {
                 ))}
               </ul>
 
-              <a href="mailto:brad@bradproductions.com" className={`services__btn${pkg.popular ? ' services__btn--primary' : ''}`}>
+              <a href="mailto:Brad@b-radproductions.com" className={`services__btn${pkg.popular ? ' services__btn--primary' : ''}`}>
                 Get in Touch
               </a>
             </div>

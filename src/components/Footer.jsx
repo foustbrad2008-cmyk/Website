@@ -86,8 +86,8 @@ export default function Footer() {
             <h4 className="footer__col-title">Contact</h4>
             <ul className="footer__contact-list">
               <li>
-                <a href="mailto:brad@bradproductions.com" className="footer__link">
-                  brad@bradproductions.com
+                <a href="mailto:Brad@b-radproductions.com" className="footer__link">
+                  Brad@b-radproductions.com
                 </a>
               </li>
               <li className="footer__contact-text">Available Mon–Sat, 9am–7pm</li>

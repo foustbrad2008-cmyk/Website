@@ -3,7 +3,9 @@ import './Navbar.css'
 import Logo from './Logo'
 
 const links = [
-  { label: 'Portfolio', href: '#portfolio' },
+  { label: 'Collections', href: '#portfolio' },
+  { label: 'Achievements', href: '#achievements' },
+  { label: 'Style', href: '#style' },
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
 ]

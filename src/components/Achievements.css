@@ -1,0 +1,97 @@
+.achievements {
+  background: var(--bg-primary);
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.achievements__header {
+  margin-bottom: 3rem;
+}
+
+/* Scrolling track */
+.achievements__track-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Fade edges */
+.achievements__track-wrap::before,
+.achievements__track-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.achievements__track-wrap::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-primary), transparent);
+}
+
+.achievements__track-wrap::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-primary), transparent);
+}
+
+.achievements__track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: scrollTrack 40s linear infinite;
+}
+
+.achievements__track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollTrack {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* Cards */
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1.5rem 1.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  min-width: 150px;
+  flex-shrink: 0;
+  transition: border-color var(--transition), transform var(--transition);
+  cursor: default;
+}
+
+.achievement-card:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-4px);
+}
+
+.achievement-card__icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.achievement-card__value {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.achievement-card__label {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-align: center;
+}
