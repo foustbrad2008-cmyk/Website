@@ -49,7 +49,7 @@ const navLinks = [
   { label: 'Services', href: '#services' },
 ]
 
-export default function Footer() {
+export default function Footer({ onContact }) {
   return (
     <footer className="footer">
       <div className="footer__top">
@@ -85,6 +85,11 @@ export default function Footer() {
           <div className="footer__col">
             <h4 className="footer__col-title">Contact</h4>
             <ul className="footer__contact-list">
+              <li>
+                <button className="footer__contact-btn" onClick={() => onContact?.()}>
+                  Get in Touch →
+                </button>
+              </li>
               <li>
                 <a href="mailto:Brad@b-radproductions.com" className="footer__link">
                   Brad@b-radproductions.com

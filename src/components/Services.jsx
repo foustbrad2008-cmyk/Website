@@ -61,7 +61,7 @@ const addons = [
   { label: 'Second shooter', price: '+$300' },
 ]
 
-export default function Services() {
+export default function Services({ onContact }) {
   return (
     <section className="services" id="services">
       <div className="container">
@@ -99,9 +99,12 @@ export default function Services() {
                 ))}
               </ul>
 
-              <a href="mailto:Brad@b-radproductions.com" className={`services__btn${pkg.popular ? ' services__btn--primary' : ''}`}>
+              <button
+                className={`services__btn${pkg.popular ? ' services__btn--primary' : ''}`}
+                onClick={() => onContact?.(pkg.name + ' Session')}
+              >
                 Get in Touch
-              </a>
+              </button>
             </div>
           ))}
         </div>

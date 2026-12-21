@@ -1,0 +1,202 @@
+.cmodal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.82);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: cmodal-fade-in 0.2s ease;
+}
+
+@keyframes cmodal-fade-in {
+  from { opacity: 0 }
+  to   { opacity: 1 }
+}
+
+.cmodal {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 580px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 2.5rem;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+  animation: cmodal-slide-in 0.25s ease;
+}
+
+@keyframes cmodal-slide-in {
+  from { transform: translateY(-20px); opacity: 0 }
+  to   { transform: translateY(0);     opacity: 1 }
+}
+
+.cmodal__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 1rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0.25rem 0.4rem;
+  border-radius: 3px;
+  transition: color 0.2s;
+}
+.cmodal__close:hover { color: #aaa; }
+
+/* Header */
+.cmodal__eyebrow {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #c9a96e;
+  margin-bottom: 0.4rem;
+}
+.cmodal__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #f0f0f0;
+  margin-bottom: 1.75rem;
+}
+
+/* Form */
+.cmodal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.cmodal__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.cmodal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cmodal__field label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.cmodal__field input,
+.cmodal__field textarea {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.85rem;
+  color: #e0e0e0;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+  resize: vertical;
+}
+.cmodal__field input::placeholder,
+.cmodal__field textarea::placeholder { color: #444; }
+.cmodal__field input:focus,
+.cmodal__field textarea:focus { border-color: #c9a96e; }
+
+/* Service chips */
+.cmodal__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.1rem;
+}
+
+.cmodal__chip {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #2a2a2a;
+  border-radius: 20px;
+  background: #1a1a1a;
+  color: #888;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s;
+  font-family: inherit;
+}
+.cmodal__chip:hover { border-color: #c9a96e; color: #c9a96e; }
+.cmodal__chip--on {
+  background: rgba(201, 169, 110, 0.12);
+  border-color: #c9a96e;
+  color: #c9a96e;
+}
+
+/* Submit */
+.cmodal__submit {
+  margin-top: 0.5rem;
+  padding: 0.85rem;
+  background: #c9a96e;
+  color: #0a0a0a;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+  font-family: inherit;
+}
+.cmodal__submit:hover { background: #d4b87a; }
+.cmodal__submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.cmodal__error {
+  font-size: 0.75rem;
+  color: #e07e7e;
+  text-align: center;
+}
+
+/* Success state */
+.cmodal__success {
+  text-align: center;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+.cmodal__success-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(74, 158, 74, 0.15);
+  border: 2px solid #4a9e4a;
+  color: #7ec87e;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cmodal__success h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #f0f0f0;
+}
+.cmodal__success p {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+@media (max-width: 540px) {
+  .cmodal { padding: 1.75rem 1.25rem; }
+  .cmodal__row { grid-template-columns: 1fr; }
+  .cmodal__title { font-size: 1.4rem; }
+}

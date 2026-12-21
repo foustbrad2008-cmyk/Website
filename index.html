@@ -26,7 +26,20 @@
     </script>
   </head>
   <body>
+    <!-- Hidden form for Netlify form discovery -->
+    <form name="visitor-emails" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+    </form>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="address" />
+      <input type="text" name="services" />
+      <textarea name="message"></textarea>
+    </form>
+
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+<script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -2,7 +2,7 @@ import { useRef, useEffect } from 'react'
 import './Achievements.css'
 
 const achievements = [
-  { icon: '📸', value: '100+',      label: 'Sessions Shot' },
+  { icon: '📸', value: '25+',       label: 'Sessions Shot' },
   { icon: '🏆', value: '4+',        label: 'Years in A/V' },
   { icon: '🎮', value: '6 Sports',  label: 'Covered' },
   { icon: '🎬', value: '4K',        label: 'Every Delivery' },

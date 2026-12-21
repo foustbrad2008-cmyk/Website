@@ -79,6 +79,9 @@
   border: 1px solid var(--border-accent);
   padding: 0.5rem 1.25rem;
   border-radius: var(--radius);
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
   transition: background var(--transition), color var(--transition), border-color var(--transition);
 }
 

@@ -10,7 +10,7 @@ const links = [
   { label: 'Services', href: '#services' },
 ]
 
-export default function Navbar() {
+export default function Navbar({ onContact }) {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
 
@@ -35,9 +35,9 @@ export default function Navbar() {
               {label}
             </a>
           ))}
-          <a href="#services" className="navbar__cta" onClick={closeMenu}>
+          <button className="navbar__cta" onClick={() => { closeMenu(); onContact?.() }}>
             Book Now
-          </a>
+          </button>
         </nav>
 
         <button
