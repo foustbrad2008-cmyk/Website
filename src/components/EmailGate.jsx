@@ -93,7 +93,7 @@ export default function EmailGate() {
         ) : (
           <>
             <div className="gate__promo-badge">🎉 Exclusive Offer</div>
-            <h2 className="gate__title">Get 15% Off<br />Your First Session</h2>
+            <h2 className="gate__title">Get 10% Off<br />Your First Session</h2>
             <p className="gate__sub">
               Drop your email and I'll send you a promo code right now — good for any photography or video package.
             </p>

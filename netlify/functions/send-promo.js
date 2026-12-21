@@ -68,7 +68,7 @@ export default async (req, context) => {
               ${promoCode}
             </p>
             <p style="color:#555;font-size:11px;margin:8px 0 0;">
-              Save 15% off your first session · mention this code when booking
+              Save 10% off your first session · mention this code when booking
             </p>
           </div>
 
@@ -102,7 +102,7 @@ export default async (req, context) => {
       body: JSON.stringify({
         from: 'B-Rad Productions <brad@b-radproductions.com>',
         to: [email],
-        subject: `Your 15% off promo code — B-Rad Productions 📸`,
+        subject: `Your 10% off promo code — B-Rad Productions 📸`,
         html,
       }),
     })
