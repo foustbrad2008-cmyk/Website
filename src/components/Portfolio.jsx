@@ -342,8 +342,12 @@ export default function Portfolio() {
                 key={item.id}
                 className="portfolio__item"
                 onClick={() => setLightbox(item)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={e => e.key === 'Enter' && setLightbox(item)}
+                aria-label={`View ${activeSport?.label} photo ${item.id}`}
               >
-                <img src={item.src} alt={activeSport?.label} loading="lazy" />
+                <img src={item.src} alt={`${activeSport?.label} photography by B-Rad Productions`} loading="lazy" />
               </div>
             ))}
           </div>
@@ -352,10 +356,18 @@ export default function Portfolio() {
       </div>
 
       {lightbox && (
-        <div className="lightbox" onClick={() => setLightbox(null)}>
-          <button className="lightbox__close" aria-label="Close">&#10005;</button>
+        <div
+          className="lightbox"
+          onClick={() => setLightbox(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Photo lightbox"
+          onKeyDown={e => e.key === 'Escape' && setLightbox(null)}
+          tabIndex={-1}
+        >
+          <button className="lightbox__close" aria-label="Close lightbox" onClick={() => setLightbox(null)}>&#10005;</button>
           <div className="lightbox__inner" onClick={e => e.stopPropagation()}>
-            <img src={lightbox.src} alt={activeSport?.label} />
+            <img src={lightbox.src} alt={`${activeSport?.label} photography by B-Rad Productions`} />
             <div className="lightbox__caption">
               <span>{activeSport?.label}</span>
             </div>

@@ -128,9 +128,13 @@ export default function EmailGate() {
               </button>
             </form>
 
-            <p className="gate__fine">No spam, ever. One email with your code, that's it.</p>
+            <p className="gate__fine">
+              By submitting you confirm you are 18+ and agree to receive one promotional email.
+              No spam. Unsubscribe anytime by emailing brad@b-radproductions.com.
+              See our <button className="gate__policy-link" onClick={() => window.__openLegal?.('privacy')}>Privacy Policy</button>.
+            </p>
             <button className="gate__skip" onClick={handleSkip}>
-              No thanks, I'll pay full price
+              Skip for now
             </button>
           </>
         )}

@@ -143,10 +143,24 @@
 .gate__btn:disabled { opacity: 0.5; cursor: default; }
 
 .gate__fine {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   color: #444;
   margin-top: 10px;
+  line-height: 1.6;
 }
+
+.gate__policy-link {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 0;
+  font-family: inherit;
+}
+.gate__policy-link:hover { color: #c9a96e; }
 
 .gate__skip {
   display: block;

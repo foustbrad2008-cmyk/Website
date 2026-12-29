@@ -158,6 +158,24 @@
 .cmodal__submit:hover { background: #d4b87a; }
 .cmodal__submit:disabled { opacity: 0.6; cursor: not-allowed; }
 
+.cmodal__privacy-note {
+  font-size: 0.7rem;
+  color: #444;
+  line-height: 1.6;
+}
+.cmodal__privacy-link {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 0;
+  font-family: inherit;
+}
+.cmodal__privacy-link:hover { color: #c9a96e; }
+
 .cmodal__error {
   font-size: 0.75rem;
   color: #e07e7e;

@@ -84,8 +84,12 @@ export default async (req, context) => {
           </div>
         </div>
 
-        <p style="color:#333;font-size:11px;text-align:center;margin-top:24px;">
-          © ${new Date().getFullYear()} B-Rad Productions · You're receiving this because you signed up at b-radproductions.com
+        <p style="color:#333;font-size:11px;text-align:center;margin-top:24px;line-height:1.7;">
+          © ${new Date().getFullYear()} B-Rad Productions · Georgia, USA<br>
+          You're receiving this because you signed up at b-radproductions.com<br>
+          <a href="mailto:brad@b-radproductions.com?subject=Unsubscribe" style="color:#555;">Unsubscribe</a>
+          &nbsp;·&nbsp;
+          <a href="https://b-radproductions.com" style="color:#555;">Privacy Policy</a>
         </p>
       </div>
     </body>

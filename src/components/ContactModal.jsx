@@ -21,6 +21,9 @@ export default function ContactModal({ open, onClose, preselect }) {
       if (preselect) {
         setForm(f => ({ ...f, services: f.services.includes(preselect) ? f.services : [...f.services, preselect] }))
       }
+      const onKey = (e) => { if (e.key === 'Escape') onClose() }
+      window.addEventListener('keydown', onKey)
+      return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
     } else {
       document.body.style.overflow = ''
     }
@@ -139,6 +142,11 @@ export default function ContactModal({ open, onClose, preselect }) {
                   onChange={e => setForm(f => ({ ...f, message: e.target.value }))}
                 />
               </div>
+
+              <p className="cmodal__privacy-note">
+                Your information is used only to respond to your inquiry. See our{' '}
+                <button className="cmodal__privacy-link" type="button" onClick={() => window.__openLegal?.('privacy')}>Privacy Policy</button>.
+              </p>
 
               {status === 'invalid-email' && (
                 <p className="cmodal__error">Please enter a valid email address (e.g. you@example.com).</p>

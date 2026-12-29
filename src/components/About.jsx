@@ -118,8 +118,8 @@ export default function About({ onContact }) {
                 </div>
                 <div className="paper-card__stat-sep">◆</div>
                 <div className="paper-card__stat">
-                  <span className="paper-card__stat-num">100%</span>
-                  <span className="paper-card__stat-label">Satisfaction</span>
+                  <span className="paper-card__stat-num">5★</span>
+                  <span className="paper-card__stat-label">Client Rated</span>
                 </div>
               </div>
 
